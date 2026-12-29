@@ -2,3 +2,5 @@
 ## Сертификат
 - [Intro to Programming](certificates/01-intro-to-programming.png)
 - [Pandas](certificates/03-pandas.png)
+- [Data Cleaning](certificates/04-data-cleaning.png)
+
