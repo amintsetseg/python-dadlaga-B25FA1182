@@ -4,3 +4,4 @@
 - [Pandas](certificates/03-pandas.png)
 - [Data Cleaning](certificates/04-data-cleaning.png)
 
+- [Data Visualization](certificates/05-data-visualization.png)
